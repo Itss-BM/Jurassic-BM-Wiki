@@ -117,8 +117,6 @@ th { color: var(--amber); font-size: .82rem; letter-spacing: .06em; text-transfo
 .recipe .loose { font-size: .88rem; color: var(--sail-dim); }
 
 /* Spoiler */
-.sealed { border: 2px dashed var(--wood); border-radius: 6px; padding: 28px; text-align: center; margin: 28px 0; }
-.sealed button { font: inherit; font-weight: 700; cursor: pointer; background: var(--amber); color: #2a1a05; border: 0; border-radius: 4px; padding: 11px 20px; box-shadow: 0 4px 0 var(--amber-deep); }
 [hidden] { display: none !important; }
 
 /* Lightbox */

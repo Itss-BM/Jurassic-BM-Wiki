@@ -1,4 +1,4 @@
-// Lightbox, the filter of the animals, the seal of the secrets page.
+// Lightbox, the filter of the animals.
 const light = document.getElementById('light');
 document.addEventListener('click', event => {
     const img = event.target.closest('.shot img');
@@ -17,7 +17,3 @@ for (const button of document.querySelectorAll('.filter button')) {
         for (const card of document.querySelectorAll('#dinos > li')) card.hidden = button.dataset.show !== '' && card.dataset.group !== button.dataset.show;
     });
 }
-document.getElementById('open')?.addEventListener('click', () => {
-    document.getElementById('sealed').hidden = false;
-    document.getElementById('seal').hidden = true;
-});
