@@ -4,194 +4,228 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Animals · Jurassic BM</title>
-<meta name="description" content="All 33 animals of the island at their real size: where each lives, what it eats, and what a tame one does for you.">
+<meta name="description" content="All 33 animals of the island at their real size: where each lives, what it eats, how it is born, and what a tame one does for you.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="wordmark" href="index.html">Jurassic BM</a><nav aria-label="Pages"><a href="index.html">Home</a><a href="tutorials.html">Tutorials</a><a href="dinosaurs.html" aria-current="page">Animals</a><a href="island.html">The island</a><a href="world.html">People & events</a><a href="gallery.html">Gallery</a><a href="secrets.html">Secrets</a></nav></div></header>
-
-<section class="small-hero"><div class="wrap"><h1>The animals</h1><p class="lead">33 species, each with a male and a female colouring, three stages of growth, its own voice and its own way of living. One block is one metre: where a blue block stands in a picture, it is as tall as you.</p></div></section>
+<header class="top"><div class="wrap"><a class="wordmark" href="index.html">Jurassic BM</a><nav aria-label="Pages"><a href="index.html">Home</a><a href="tutorials.html">Guide</a><a href="crafting.html">Crafting</a><a href="dinosaurs.html" aria-current="page">Animals</a><a href="island.html">The island</a><a href="people.html">People &amp; quests</a><a href="world.html">Discoveries</a><a href="companions.html">Companions</a><a href="overworld.html">Overworld</a><a href="gallery.html">Gallery</a></nav></div></header>
+<section class="small-hero"><div class="wrap"><h1>The animals</h1><p class="lead">33 species, each with a male and a female colouring, three stages of growth, its own voice and its own way of living. One block is one metre. Where somebody in armour stands beside an animal, that figure is as tall as you.</p></div></section>
 <main class="wrap">
 <div class="filter" role="group" aria-label="Show">
 <button type="button" aria-pressed="true" data-show="">All</button><button type="button" aria-pressed="false" data-show="Hunters">Hunters</button><button type="button" aria-pressed="false" data-show="Plant eaters">Plant eaters</button><button type="button" aria-pressed="false" data-show="Sky and sea">Sky and sea</button><button type="button" aria-pressed="false" data-show="Ice age">Ice age</button><button type="button" aria-pressed="false" data-show="Birds and small ones">Birds and small ones</button><button type="button" aria-pressed="false" data-show="Living fossils">Living fossils</button>
 </div>
-<ul class="grid small" id="dinos"><li class="card dino" data-group="Hunters">
-<figure class="shot"><img src="img/dino/compsognathus.jpg" alt="Compsognathus, the model as it is in the game" loading="lazy"><figcaption>Compsognathus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<ul class="grid small" id="dinos"><li class="card dino" id="compsognathus" data-group="Hunters">
+<figure class="shot"><img src="img/dino/compsognathus.jpg" alt="Compsognathus" loading="lazy"><figcaption>Compsognathus</figcaption></figure>
 <div class="body"><h3>Compsognathus</h3><span class="len">1 m</span>
 <p>A small swarm that steals dropped food.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Titanwood Jungle, Amber Shore</li><li class="tame">tame: fetches what lies around</li></ul></div></li>
-<li class="card dino" data-group="Hunters">
-<figure class="shot"><img src="img/dino/velociraptor.jpg" alt="Velociraptor, the model as it is in the game" loading="lazy"><figcaption>Velociraptor. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Titanwood Jungle, Amber Shore, Canopy Hollows, Bamboo Labyrinth</dd><dt>Tame</dt><dd>3 meals: fetches what lies around</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="velociraptor" data-group="Hunters">
+<figure class="shot"><img src="img/dino/velociraptor.jpg" alt="Velociraptor" loading="lazy"><figcaption>Velociraptor</figcaption></figure>
 <div class="body"><h3>Velociraptor</h3><span class="len">2 m</span>
 <p>Feathered and no taller than a turkey, as it really was. The pack flanks its prey, at night.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Fern Prairie, Fossil Badlands</li><li class="tame">tame: fights beside you</li></ul></div></li>
-<li class="card dino" data-group="Hunters">
-<figure class="shot"><img src="img/dino/utahraptor.jpg" alt="Utahraptor, the model as it is in the game" loading="lazy"><figcaption>Utahraptor. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Fern Prairie, Fossil Badlands, Saltglass Desert, Umbral Thicket</dd><dt>Tame</dt><dd>6 meals: fights beside you</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="utahraptor" data-group="Hunters">
+<figure class="shot"><img src="img/dino/utahraptor.jpg" alt="Utahraptor" loading="lazy"><figcaption>Utahraptor</figcaption></figure>
 <div class="body"><h3>Utahraptor</h3><span class="len">6.1 m</span>
 <p>The big raptor. Hunts alone or in pairs and leaps onto large prey.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Fossil Badlands, Redwood Terraces</li><li class="tame">tame: mount (small saddle), leaps</li></ul></div></li>
-<li class="card dino" data-group="Hunters">
-<figure class="shot"><img src="img/dino/dilophosaurus.jpg" alt="Dilophosaurus, the model as it is in the game" loading="lazy"><figcaption>Dilophosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Fossil Badlands, Redwood Terraces, Palebark Stand</dd><dt>Tame</dt><dd>10 meals: mount (small saddle), leaps</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="dilophosaurus" data-group="Hunters">
+<figure class="shot"><img src="img/dino/dilophosaurus.jpg" alt="Dilophosaurus" loading="lazy"><figcaption>Dilophosaurus</figcaption></figure>
 <div class="body"><h3>Dilophosaurus</h3><span class="len">6.5 m</span>
 <p>Up in the dark. It rattles before it attacks: walk away and it lets you go. No frill, no spit.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Umbral Thicket</li><li class="tame">tame: keeps watch all night</li></ul></div></li>
-<li class="card dino" data-group="Hunters">
-<figure class="shot"><img src="img/dino/carnotaurus.jpg" alt="Carnotaurus, the model as it is in the game" loading="lazy"><figcaption>Carnotaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Umbral Thicket, Monkey-Puzzle Ridge, Ribcage Caverns, Rootglow Grotto</dd><dt>Tame</dt><dd>8 meals: keeps watch all night</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="carnotaurus" data-group="Hunters">
+<figure class="shot"><img src="img/dino/carnotaurus.jpg" alt="Carnotaurus" loading="lazy"><figcaption>Carnotaurus</figcaption></figure>
 <div class="body"><h3>Carnotaurus</h3><span class="len">8 m</span>
 <p>Sprints in straight lines and turns badly.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Saltglass Desert</li><li class="tame">tame: mount (medium saddle)</li></ul></div></li>
-<li class="card dino" data-group="Hunters">
-<figure class="shot"><img src="img/dino/cryolophosaurus.jpg" alt="Cryolophosaurus, the model as it is in the game" loading="lazy"><figcaption>Cryolophosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Saltglass Desert</dd><dt>Tame</dt><dd>10 meals: mount (medium saddle)</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="cryolophosaurus" data-group="Hunters">
+<figure class="shot"><img src="img/dino/cryolophosaurus.jpg" alt="Cryolophosaurus" loading="lazy"><figcaption>Cryolophosaurus</figcaption></figure>
 <div class="body"><h3>Cryolophosaurus</h3><span class="len">6.6 m</span>
 <p>A lone hunter of the cold, up at dusk. Two of them settle a border by showing their crests.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Polar Dusk Forest</li><li class="tame">tame: keeps you from freezing</li></ul></div></li>
-<li class="card dino" data-group="Hunters">
-<figure class="shot"><img src="img/dino/tyrannosaurus.jpg" alt="Tyrannosaurus, the model as it is in the game" loading="lazy"><figcaption>Tyrannosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Polar Dusk Forest, Mistpine Taiga</dd><dt>Tame</dt><dd>9 meals: keeps you from freezing</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="tyrannosaurus" data-group="Hunters">
+<figure class="shot"><img src="img/dino/tyrannosaurus.jpg" alt="Tyrannosaurus" loading="lazy"><figcaption>Tyrannosaurus</figcaption></figure>
 <div class="body"><h3>Tyrannosaurus</h3><span class="len">13 m</span>
 <p>The apex hunter, alone on its ground. A grown one takes food from nobody.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Thornback Savanna, Sequoia Cathedral</li><li class="tame">tame: mount (large saddle), needs a Primal Heart</li></ul></div></li>
-<li class="card dino" data-group="Hunters">
-<figure class="shot"><img src="img/dino/spinosaurus.jpg" alt="Spinosaurus, the model as it is in the game" loading="lazy"><figcaption>Spinosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Thornback Savanna, Sequoia Cathedral, Tar Pits</dd><dt>Tame</dt><dd>with a Primal Heart: mount (large saddle), needs a Primal Heart</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="spinosaurus" data-group="Hunters">
+<figure class="shot"><img src="img/dino/spinosaurus.jpg" alt="Spinosaurus" loading="lazy"><figcaption>Spinosaurus</figcaption></figure>
 <div class="body"><h3>Spinosaurus</h3><span class="len">14 m</span>
 <p>Fishes in the shallows, hunts from below, walks on land.</p>
-<ul class="tags"><li class="water">eats fish</li><li>Tidewater River, Strangler Mangrove</li><li class="tame">tame: mount on land and under water (large saddle)</li></ul></div></li>
-<li class="card dino" data-group="Plant eaters">
-<figure class="shot"><img src="img/dino/parasaurolophus.jpg" alt="Parasaurolophus, the model as it is in the game" loading="lazy"><figcaption>Parasaurolophus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Tidewater River, Strangler Mangrove</dd><dt>Tame</dt><dd>10 meals: mount on land and under water (large saddle)</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="water">eats fish</li></ul></div></li>
+<li class="card dino" id="parasaurolophus" data-group="Plant eaters">
+<figure class="shot"><img src="img/dino/parasaurolophus.jpg" alt="Parasaurolophus" loading="lazy"><figcaption>Parasaurolophus</figcaption></figure>
 <div class="body"><h3>Parasaurolophus</h3><span class="len">9.4 m</span>
 <p>Lives in herds of five to nine. Its horn call warns of hunters.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Fern Prairie, Fogfern Swamp</li><li class="tame">tame: mount (medium saddle), sounds its horn</li></ul></div></li>
-<li class="card dino" data-group="Plant eaters">
-<figure class="shot"><img src="img/dino/gallimimus.jpg" alt="Gallimimus, the model as it is in the game" loading="lazy"><figcaption>Gallimimus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Fern Prairie, Fogfern Swamp, Canopy Hollows, Magnolia Vale, Sequoia Cathedral</dd><dt>Tame</dt><dd>5 meals: mount (medium saddle), sounds its horn</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="gallimimus" data-group="Plant eaters">
+<figure class="shot"><img src="img/dino/gallimimus.jpg" alt="Gallimimus" loading="lazy"><figcaption>Gallimimus</figcaption></figure>
 <div class="body"><h3>Gallimimus</h3><span class="len">6.1 m</span>
 <p>Flees in flocks of up to twelve.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Fern Prairie, Thornback Savanna</li><li class="tame">tame: mount (small saddle)</li></ul></div></li>
-<li class="card dino" data-group="Plant eaters">
-<figure class="shot"><img src="img/dino/triceratops.jpg" alt="Triceratops, the model as it is in the game" loading="lazy"><figcaption>Triceratops. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Fern Prairie, Thornback Savanna, Herdlands Mesa, Saltglass Desert</dd><dt>Tame</dt><dd>6 meals: mount (small saddle)</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="triceratops" data-group="Plant eaters">
+<figure class="shot"><img src="img/dino/triceratops.jpg" alt="Triceratops" loading="lazy"><figcaption>Triceratops</figcaption></figure>
 <div class="body"><h3>Triceratops</h3><span class="len">9 m</span>
 <p>Peaceful until it is hit. Then it charges.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Fern Prairie, Thornback Savanna</li><li class="tame">tame: mount (large saddle), rams</li></ul></div></li>
-<li class="card dino" data-group="Plant eaters">
-<figure class="shot"><img src="img/dino/stegosaurus.jpg" alt="Stegosaurus, the model as it is in the game" loading="lazy"><figcaption>Stegosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Fern Prairie, Thornback Savanna, Tar Pits</dd><dt>Tame</dt><dd>8 meals: mount (large saddle), rams</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="stegosaurus" data-group="Plant eaters">
+<figure class="shot"><img src="img/dino/stegosaurus.jpg" alt="Stegosaurus" loading="lazy"><figcaption>Stegosaurus</figcaption></figure>
 <div class="body"><h3>Stegosaurus</h3><span class="len">7 m</span>
 <p>Its tail swipe hits everything behind it.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Ginkgo Grove, Magnolia Vale</li><li class="tame">tame: carries two chests</li></ul></div></li>
-<li class="card dino" data-group="Plant eaters">
-<figure class="shot"><img src="img/dino/ankylosaurus.jpg" alt="Ankylosaurus, the model as it is in the game" loading="lazy"><figcaption>Ankylosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Ginkgo Grove, Magnolia Vale, Spire Fungi Fields, Monkey-Puzzle Ridge</dd><dt>Tame</dt><dd>6 meals: carries two chests</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="ankylosaurus" data-group="Plant eaters">
+<figure class="shot"><img src="img/dino/ankylosaurus.jpg" alt="Ankylosaurus" loading="lazy"><figcaption>Ankylosaurus</figcaption></figure>
 <div class="body"><h3>Ankylosaurus</h3><span class="len">7.5 m</span>
 <p>Armoured. The club leaves even a great hunter dazed.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Fossil Badlands, Herdlands Mesa</li><li class="tame">tame: breaks rock, carries two chests</li></ul></div></li>
-<li class="card dino" data-group="Plant eaters">
-<figure class="shot"><img src="img/dino/pachycephalosaurus.jpg" alt="Pachycephalosaurus, the model as it is in the game" loading="lazy"><figcaption>Pachycephalosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Fossil Badlands, Herdlands Mesa, Ember Caldera</dd><dt>Tame</dt><dd>6 meals: breaks rock, carries two chests</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="pachycephalosaurus" data-group="Plant eaters">
+<figure class="shot"><img src="img/dino/pachycephalosaurus.jpg" alt="Pachycephalosaurus" loading="lazy"><figcaption>Pachycephalosaurus</figcaption></figure>
 <div class="body"><h3>Pachycephalosaurus</h3><span class="len">4.5 m</span>
 <p>Head-butts rivals, and players.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Windcarved Highlands</li></ul></div></li>
-<li class="card dino" data-group="Plant eaters">
-<figure class="shot"><img src="img/dino/therizinosaurus.jpg" alt="Therizinosaurus, the model as it is in the game" loading="lazy"><figcaption>Therizinosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Windcarved Highlands, Redwood Terraces</dd><dt>Tame</dt><dd>6 meals</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="therizinosaurus" data-group="Plant eaters">
+<figure class="shot"><img src="img/dino/therizinosaurus.jpg" alt="Therizinosaurus" loading="lazy"><figcaption>Therizinosaurus</figcaption></figure>
 <div class="body"><h3>Therizinosaurus</h3><span class="len">9.6 m</span>
 <p>A plant eater with the longest claws there ever were. When it rears up, walk away.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Bamboo Labyrinth</li><li class="tame">tame: reaps what is ripe</li></ul></div></li>
-<li class="card dino" data-group="Plant eaters">
-<figure class="shot"><img src="img/dino/pachyrhinosaurus.jpg" alt="Pachyrhinosaurus, the model as it is in the game" loading="lazy"><figcaption>Pachyrhinosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Bamboo Labyrinth, Ginkgo Grove</dd><dt>Tame</dt><dd>8 meals: reaps what is ripe</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="pachyrhinosaurus" data-group="Plant eaters">
+<figure class="shot"><img src="img/dino/pachyrhinosaurus.jpg" alt="Pachyrhinosaurus" loading="lazy"><figcaption>Pachyrhinosaurus</figcaption></figure>
 <div class="body"><h3>Pachyrhinosaurus</h3><span class="len">6.4 m</span>
 <p>The herd closes a ring around its young, heads out.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Glacier Shelf</li><li class="tame">tame: mount (medium saddle), carries two chests</li></ul></div></li>
-<li class="card dino" data-group="Plant eaters">
-<figure class="shot"><img src="img/dino/brachiosaurus.jpg" alt="Brachiosaurus, the model as it is in the game" loading="lazy"><figcaption>Brachiosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Glacier Shelf, Frostbite Strand</dd><dt>Tame</dt><dd>7 meals: mount (medium saddle), carries two chests</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="brachiosaurus" data-group="Plant eaters">
+<figure class="shot"><img src="img/dino/brachiosaurus.jpg" alt="Brachiosaurus" loading="lazy"><figcaption>Brachiosaurus</figcaption></figure>
 <div class="body"><h3>Brachiosaurus</h3><span class="len">16.8 m</span>
 <p>A gentle giant that eats treetops. You can walk under its belly.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Titanwood Jungle</li><li class="tame">tame: a travelling platform for four, with trunks</li></ul></div></li>
-<li class="card dino" data-group="Sky and sea">
-<figure class="shot"><img src="img/dino/pteranodon.jpg" alt="Pteranodon, the model as it is in the game" loading="lazy"><figcaption>Pteranodon. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Titanwood Jungle</dd><dt>Tame</dt><dd>10 meals: a travelling platform for four, with trunks</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="pteranodon" data-group="Sky and sea">
+<figure class="shot"><img src="img/dino/pteranodon.jpg" alt="Pteranodon" loading="lazy"><figcaption>Pteranodon</figcaption></figure>
 <div class="body"><h3>Pteranodon</h3><span class="len">3.1 m</span>
 <p>Nests on rock needles and dives for fish. Its wings span 6.5 metres.</p>
-<ul class="tags"><li class="water">eats fish</li><li>Pteranodon Spires, Bonebreaker Cliffs</li><li class="tame">tame: flying mount (small saddle)</li></ul></div></li>
-<li class="card dino" data-group="Sky and sea">
-<figure class="shot"><img src="img/dino/elasmosaurus.jpg" alt="Elasmosaurus, the model as it is in the game" loading="lazy"><figcaption>Elasmosaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Pteranodon Spires, Bonebreaker Cliffs, Cloud Meadows, Ember Caldera</dd><dt>Tame</dt><dd>7 meals: flying mount (small saddle)</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="water">eats fish</li></ul></div></li>
+<li class="card dino" id="elasmosaurus" data-group="Sky and sea">
+<figure class="shot"><img src="img/dino/elasmosaurus.jpg" alt="Elasmosaurus" loading="lazy"><figcaption>Elasmosaurus</figcaption></figure>
 <div class="body"><h3>Elasmosaurus</h3><span class="len">11 m</span>
 <p>Curious and harmless. Comes to look at boats.</p>
-<ul class="tags"><li class="water">eats fish</li><li>Coral Lagoon</li><li class="tame">tame: water mount (medium saddle)</li></ul></div></li>
-<li class="card dino" data-group="Sky and sea">
-<figure class="shot"><img src="img/dino/mosasaurus.jpg" alt="Mosasaurus, the model as it is in the game" loading="lazy"><figcaption>Mosasaurus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Coral Lagoon</dd><dt>Tame</dt><dd>7 meals: water mount (medium saddle)</dd><dt>Born from</dt><dd>spawn sac</dd></dl>
+<ul class="tags"><li class="water">eats fish</li></ul></div></li>
+<li class="card dino" id="mosasaurus" data-group="Sky and sea">
+<figure class="shot"><img src="img/dino/mosasaurus.jpg" alt="Mosasaurus" loading="lazy"><figcaption>Mosasaurus</figcaption></figure>
 <div class="body"><h3>Mosasaurus</h3><span class="len">26 m</span>
 <p>Lives where the sea is deepest. Warns once, then breaches onto boats. Nobody tames it.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Leviathan Deep</li></ul></div></li>
-<li class="card dino" data-group="Ice age">
-<figure class="shot"><img src="img/dino/mammoth.jpg" alt="Woolly mammoth, the model as it is in the game" loading="lazy"><figcaption>Woolly mammoth. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Leviathan Deep</dd><dt>Tame</dt><dd>never</dd><dt>Born from</dt><dd>spawn sac</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="mammoth" data-group="Ice age">
+<figure class="shot"><img src="img/dino/mammoth.jpg" alt="Woolly mammoth" loading="lazy"><figcaption>Woolly mammoth</figcaption></figure>
 <div class="body"><h3>Woolly mammoth</h3><span class="len">4.4 m</span>
 <p>They stand around their young, tusks outward. One warns you. After that the tusks sweep.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Rime Crown</li><li class="tame">tame: mount (medium saddle), two chests, keeps you warm</li></ul></div></li>
-<li class="card dino" data-group="Ice age">
-<figure class="shot"><img src="img/dino/coelodonta.jpg" alt="Woolly rhino, the model as it is in the game" loading="lazy"><figcaption>Woolly rhino. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Rime Crown, Shardice Field</dd><dt>Tame</dt><dd>8 meals: mount (medium saddle), two chests, keeps you warm</dd><dt>Born from</dt><dd>a host: cow, horse or camel</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="coelodonta" data-group="Ice age">
+<figure class="shot"><img src="img/dino/coelodonta.jpg" alt="Woolly rhino" loading="lazy"><figcaption>Woolly rhino</figcaption></figure>
 <div class="body"><h3>Woolly rhino</h3><span class="len">3.7 m</span>
 <p>Bad eyes and a worse temper. Runs straight, so step aside late.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Shardice Field</li><li class="tame">tame: mount (medium saddle), charges</li></ul></div></li>
-<li class="card dino" data-group="Ice age">
-<figure class="shot"><img src="img/dino/megaloceros.jpg" alt="Giant deer, the model as it is in the game" loading="lazy"><figcaption>Giant deer. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Shardice Field, Meltwater Run, Rime Crown</dd><dt>Tame</dt><dd>7 meals: mount (medium saddle), charges</dd><dt>Born from</dt><dd>a host: horse, donkey or mule</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="megaloceros" data-group="Ice age">
+<figure class="shot"><img src="img/dino/megaloceros.jpg" alt="Giant deer" loading="lazy"><figcaption>Giant deer</figcaption></figure>
 <div class="body"><h3>Giant deer</h3><span class="len">3.4 m</span>
 <p>One or two stags among many hinds. On quiet days the stags lock antlers.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Polar Dusk Forest, Cloud Meadows</li><li class="tame">tame: mount (small saddle)</li></ul></div></li>
-<li class="card dino" data-group="Ice age">
-<figure class="shot"><img src="img/dino/smilodon.jpg" alt="Sabre-toothed cat, the model as it is in the game" loading="lazy"><figcaption>Sabre-toothed cat. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Polar Dusk Forest, Cloud Meadows, Palebark Stand, Mistpine Taiga, Meltwater Run</dd><dt>Tame</dt><dd>6 meals: mount (small saddle)</dd><dt>Born from</dt><dd>a host: cow, mooshroom or goat</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="smilodon" data-group="Ice age">
+<figure class="shot"><img src="img/dino/smilodon.jpg" alt="Sabre-toothed cat" loading="lazy"><figcaption>Sabre-toothed cat</figcaption></figure>
 <div class="body"><h3>Sabre-toothed cat</h3><span class="len">2.6 m</span>
 <p>Comes near in the dark with its belly to the ground, pounces and holds on.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Glacier Shelf, Polar Dusk Forest</li><li class="tame">tame: mount (small saddle)</li></ul></div></li>
-<li class="card dino" data-group="Birds and small ones">
-<figure class="shot"><img src="img/dino/kelenken.jpg" alt="Terror bird, the model as it is in the game" loading="lazy"><figcaption>Terror bird. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Glacier Shelf, Polar Dusk Forest, Frostbite Strand</dd><dt>Tame</dt><dd>8 meals: mount (small saddle)</dd><dt>Born from</dt><dd>a host: wolf or panda</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="kelenken" data-group="Birds and small ones">
+<figure class="shot"><img src="img/dino/kelenken.jpg" alt="Terror bird" loading="lazy"><figcaption>Terror bird</figcaption></figure>
 <div class="body"><h3>Terror bird</h3><span class="len">3.2 m</span>
 <p>Sets off from far away and strikes without stopping. Its egg is thrown, not incubated.</p>
-<ul class="tags"><li class="meat">eats meat</li><li>Thornback Savanna</li><li class="tame">tame: mount (small saddle), kicks</li></ul></div></li>
-<li class="card dino" data-group="Birds and small ones">
-<figure class="shot"><img src="img/dino/dodo.jpg" alt="Dodo, the model as it is in the game" loading="lazy"><figcaption>Dodo. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Thornback Savanna</dd><dt>Tame</dt><dd>8 meals: mount (small saddle), kicks</dd><dt>Born from</dt><dd>thrown egg</dd></dl>
+<ul class="tags"><li class="meat">eats meat</li></ul></div></li>
+<li class="card dino" id="dodo" data-group="Birds and small ones">
+<figure class="shot"><img src="img/dino/dodo.jpg" alt="Dodo" loading="lazy"><figcaption>Dodo</figcaption></figure>
 <div class="body"><h3>Dodo</h3><span class="len">1.1 m</span>
 <p>Runs from nobody. A few of the flock come to look at whoever stands still. Two meals and it trusts you.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Amber Shore</li></ul></div></li>
-<li class="card dino" data-group="Birds and small ones">
-<figure class="shot"><img src="img/dino/arthropleura.jpg" alt="Arthropleura, the model as it is in the game" loading="lazy"><figcaption>Arthropleura. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Amber Shore</dd><dt>Tame</dt><dd>2 meals</dd><dt>Born from</dt><dd>thrown egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="arthropleura" data-group="Birds and small ones">
+<figure class="shot"><img src="img/dino/arthropleura.jpg" alt="Arthropleura" loading="lazy"><figcaption>Arthropleura</figcaption></figure>
 <div class="body"><h3>Arthropleura</h3><span class="len">2.6 m</span>
 <p>A millipede longer than a person is tall. Attacks nobody and curls up when touched.</p>
-<ul class="tags"><li class="plants">eats plants</li><li>Fogfern Swamp, Rootglow Grotto</li></ul></div></li>
-<li class="card dino" data-group="Birds and small ones">
-<figure class="shot"><img src="img/dino/meganeura.jpg" alt="Meganeura, the model as it is in the game" loading="lazy"><figcaption>Meganeura. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Fogfern Swamp, Rootglow Grotto, Canopy Hollows, Spire Fungi Fields, Ribcage Caverns, Silent Strata</dd><dt>Tame</dt><dd>4 meals</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="plants">eats plants</li></ul></div></li>
+<li class="card dino" id="meganeura" data-group="Birds and small ones">
+<figure class="shot"><img src="img/dino/meganeura.jpg" alt="Meganeura" loading="lazy"><figcaption>Meganeura</figcaption></figure>
 <div class="body"><h3>Meganeura</h3><span class="len">42 cm</span>
 <p>A dragonfly with wings 70 cm across. Hovers, darts and sits on stalks.</p>
-<ul class="tags"><li class="water">eats insects</li><li>Fogfern Swamp, Strangler Mangrove</li></ul></div></li>
-<li class="card dino" data-group="Birds and small ones">
-<figure class="shot"><img src="img/dino/diplocaulus.jpg" alt="Diplocaulus, the model as it is in the game" loading="lazy"><figcaption>Diplocaulus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Fogfern Swamp, Strangler Mangrove</dd><dt>Tame</dt><dd>only as a hatchling</dd><dt>Born from</dt><dd>an egg</dd></dl>
+<ul class="tags"><li class="water">eats insects</li></ul></div></li>
+<li class="card dino" id="diplocaulus" data-group="Birds and small ones">
+<figure class="shot"><img src="img/dino/diplocaulus.jpg" alt="Diplocaulus" loading="lazy"><figcaption>Diplocaulus</figcaption></figure>
 <div class="body"><h3>Diplocaulus</h3><span class="len">1.1 m</span>
 <p>Lies on the ground of shallow water and snaps up what swims over it.</p>
-<ul class="tags"><li class="water">eats fish</li><li>Fogfern Swamp, Tidewater River</li></ul></div></li>
-<li class="card dino" data-group="Living fossils">
-<figure class="shot"><img src="img/dino/coelacanth.jpg" alt="Coelacanth, the model as it is in the game" loading="lazy"><figcaption>Coelacanth. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Fogfern Swamp, Tidewater River, Strangler Mangrove</dd><dt>Tame</dt><dd>3 meals</dd><dt>Born from</dt><dd>spawn sac</dd></dl>
+<ul class="tags"><li class="water">eats fish</li></ul></div></li>
+<li class="card dino" id="coelacanth" data-group="Living fossils">
+<figure class="shot"><img src="img/dino/coelacanth.jpg" alt="Coelacanth" loading="lazy"><figcaption>Coelacanth</figcaption></figure>
 <div class="body"><h3>Coelacanth</h3><span class="len">2.1 m</span>
 <p>A living fossil of the deep. Now and then it stands on its head.</p>
-<ul class="tags"><li class="water">eats fish</li><li>Leviathan Deep</li></ul></div></li>
-<li class="card dino" data-group="Living fossils">
-<figure class="shot"><img src="img/dino/ammonite.jpg" alt="Ammonite, the model as it is in the game" loading="lazy"><figcaption>Ammonite. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Leviathan Deep, Icefloe Sea</dd><dt>Tame</dt><dd>5 meals</dd><dt>Born from</dt><dd>spawn sac</dd></dl>
+<ul class="tags"><li class="water">eats fish</li></ul></div></li>
+<li class="card dino" id="ammonite" data-group="Living fossils">
+<figure class="shot"><img src="img/dino/ammonite.jpg" alt="Ammonite" loading="lazy"><figcaption>Ammonite</figcaption></figure>
 <div class="body"><h3>Ammonite</h3><span class="len">2.8 m</span>
 <p>Drifts. Draws back into its shell when touched, and then hardly anything hurts it.</p>
-<ul class="tags"><li class="water">eats fish</li><li>Leviathan Deep, Icefloe Sea</li></ul></div></li>
-<li class="card dino" data-group="Living fossils">
-<figure class="shot"><img src="img/dino/nautilus.jpg" alt="Nautilus, the model as it is in the game" loading="lazy"><figcaption>Nautilus. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Leviathan Deep, Icefloe Sea</dd><dt>Tame</dt><dd>7 meals</dd><dt>Born from</dt><dd>spawn sac</dd></dl>
+<ul class="tags"><li class="water">eats fish</li></ul></div></li>
+<li class="card dino" id="nautilus" data-group="Living fossils">
+<figure class="shot"><img src="img/dino/nautilus.jpg" alt="Nautilus" loading="lazy"><figcaption>Nautilus</figcaption></figure>
 <div class="body"><h3>Nautilus</h3><span class="len">27 cm</span>
 <p>The smallest animal of the island, drifting over the reef.</p>
-<ul class="tags"><li class="water">eats fish</li><li>Coral Lagoon</li></ul></div></li>
-<li class="card dino" data-group="Living fossils">
-<figure class="shot"><img src="img/dino/trilobite.jpg" alt="Trilobite, the model as it is in the game" loading="lazy"><figcaption>Trilobite. Where a blue block stands beside it, that block is as tall as a player.</figcaption></figure>
+<dl><dt>Lives in</dt><dd>Coral Lagoon</dd><dt>Tame</dt><dd>4 meals</dd><dt>Born from</dt><dd>spawn sac</dd></dl>
+<ul class="tags"><li class="water">eats fish</li></ul></div></li>
+<li class="card dino" id="trilobite" data-group="Living fossils">
+<figure class="shot"><img src="img/dino/trilobite.jpg" alt="Trilobite" loading="lazy"><figcaption>Trilobite</figcaption></figure>
 <div class="body"><h3>Trilobite</h3><span class="len">73 cm</span>
 <p>Crawls over the sand and digs itself in.</p>
-<ul class="tags"><li class="water">eats fish</li><li>Coral Lagoon</li></ul></div></li></ul>
+<dl><dt>Lives in</dt><dd>Coral Lagoon</dd><dt>Tame</dt><dd>3 meals</dd><dt>Born from</dt><dd>spawn sac</dd></dl>
+<ul class="tags"><li class="water">eats fish</li></ul></div></li></ul>
 
 <h2>What all of them share</h2>
 <ul>
 <li><b>They live there.</b> Herds graze, drink and look out; packs rest, travel and hunt. Hunters leave carcasses, and thieves come for them.</li>
-<li><b>They keep to their land.</b> Every species has its biomes on the island and appears nowhere else, in no other dimension.</li>
-<li><b>They warn you.</b> Many show or call before they attack. Whoever leaves then is let go.</li>
+<li><b>They keep to their land.</b> Every species has its biomes on the island and appears in no other dimension.</li>
+<li><b>Many warn you.</b> They rear up, rattle or call before they attack. Whoever leaves then is let go.</li>
 <li><b>Meat eaters come for people.</b> A hungry one from as far as it sees. Creative, spectator and peaceful are left alone.</li>
 <li><b>Each has genes.</b> Size, speed, health, strength and colouring are inherited, with a small chance of a mutation.</li>
+<li><b>Small ones fit in a bucket.</b> Use a water bucket on a nautilus, trilobite or Diplocaulus of any age, or on a hatchling of Velociraptor, Compsognathus, Elasmosaurus, Mosasaurus, coelacanth or ammonite.</li>
 </ul>
+<p>How to win one over, ride it and give it work: <a href="tutorials.html#taming">the guide</a>.</p>
 </main>
 <footer><div class="wrap">
-<p><b>Jurassic BM</b> is a mod for Minecraft 1.21.1 on NeoForge, in English and German. Version 0.1.0, in development.</p>
+<p><b>Jurassic BM</b> is a mod for Minecraft 1.21.1 on NeoForge, in English and German. These pages describe version 1.5.0.</p>
 <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
 </div></footer>
 <dialog class="light" id="light"><img alt=""><p></p></dialog>

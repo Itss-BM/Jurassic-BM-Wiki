@@ -3,17 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tutorials · Jurassic BM</title>
+<title>Guide · Jurassic BM</title>
 <meta name="description" content="Step by step: the bone portal, the first fossil, the four machines, hatching, taming, riding, breeding.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="wordmark" href="index.html">Jurassic BM</a><nav aria-label="Pages"><a href="index.html">Home</a><a href="tutorials.html" aria-current="page">Tutorials</a><a href="dinosaurs.html">Animals</a><a href="island.html">The island</a><a href="world.html">People & events</a><a href="gallery.html">Gallery</a><a href="secrets.html">Secrets</a></nav></div></header>
-
-<section class="small-hero"><div class="wrap"><h1>Tutorials</h1><p class="lead">From the first piece of amber to a herd of your own. Each part stands by itself; start at the top if the mod is new to you.</p></div></section>
-<main class="wrap"><div class="two">
-<nav class="toc" aria-label="On this page"><a href="#portal">1. Get to the island</a><a href="#first">2. From fossil to hatchling</a><a href="#scanner">3. The Field Guide</a><a href="#taming">4. Taming</a><a href="#riding">5. Riding, orders, work</a><a href="#breeding">6. Breeding and genes</a><a href="#births">7. Sacs, thrown eggs, hosts</a><a href="#camp">8. The camp</a><a href="#recipes">All recipes</a><a href="#rules">Game rules</a></nav>
+<header class="top"><div class="wrap"><a class="wordmark" href="index.html">Jurassic BM</a><nav aria-label="Pages"><a href="index.html">Home</a><a href="tutorials.html" aria-current="page">Guide</a><a href="crafting.html">Crafting</a><a href="dinosaurs.html">Animals</a><a href="island.html">The island</a><a href="people.html">People &amp; quests</a><a href="world.html">Discoveries</a><a href="companions.html">Companions</a><a href="overworld.html">Overworld</a><a href="gallery.html">Gallery</a></nav></div></header>
+<section class="small-hero"><div class="wrap"><h1>Guide</h1><p class="lead">From the first piece of amber to a herd of your own. Start at the top if the mod is new to you.</p></div></section><main class="wrap"><div class="two">
+<nav class="toc" aria-label="On this page"><a href="#loop">In short</a><a href="#portal">1. Get to the island</a><a href="#first">2. Fossil to hatchling</a><a href="#scanner">3. The Field Guide</a><a href="#taming">4. Taming</a><a href="#riding">5. Riding, orders, work</a><a href="#breeding">6. Breeding and genes</a><a href="#births">7. Sacs, thrown eggs, hosts</a><a href="#next">8. And then?</a><a href="#keys">Keys</a><a href="#rules">Game rules</a></nav>
 <div>
+<h2 id="loop">In short</h2>
+<ol class="steps">
+<li><p><b>Amber</b> from the Overworld lights a portal of <b>bone blocks</b>. It leads to the island.</p></li>
+<li><p><b>Fossils</b> from the island’s ground are cleaned in the <b>Cleaning Bench</b>.</p></li>
+<li><p>Clean fossils of one species fill a <b>Genome Disc</b> in the <b>Gene Splicer</b>. <b>Amber</b> with an insect in it helps, through the <b>Amber Extractor</b>.</p></li>
+<li><p>The full disc makes an <b>egg</b> in the <b>Incubator</b>, and the egg hatches.</p></li>
+<li><p><b>Feed</b> the hatchling, and it is yours. Two days later you can <b>saddle</b> it.</p></li>
+</ol>
+
 <h2 id="portal">1. Get to the island</h2>
 <ol class="steps">
 <li><p><b>Find amber.</b> Amber Ore lies in the stone of the Overworld between heights 0 and 64, in every biome. It drops Raw Amber.</p></li>
@@ -22,14 +29,20 @@
 <li><p><b>Light it</b> by using the Primal Igniter on the inside of the frame. It works in the Overworld and on the island only.</p></li>
 <li><p><b>Step through.</b> You always arrive on the Amber Shore, on the south coast, beside a return portal that is already there.</p></li>
 </ol>
-<div class="recipes"><div class="recipe"><b>Primal Igniter</b><span class="loose">Raw Amber + Flint and Steel</span></div><div class="recipe"><b>Raw Amber</b><span class="craft" style="grid-template-columns:repeat(2, 1fr)"><i>Amber Chip</i><i>Amber Chip</i><i>Amber Chip</i><i>Amber Chip</i></span></div></div>
+<div class="recipes"><figure class="recipe" id="r-primal_igniter" style="width:264px"><img class="px" src="img/recipes/primal_igniter.png" width="242" height="118" alt="Primal Igniter: Raw Amber, Flint and Steel" loading="lazy"><figcaption><b>Primal Igniter</b></figcaption></figure>
+<figure class="recipe" id="r-raw_amber_from_chips" style="width:264px"><img class="px" src="img/recipes/raw_amber_from_chips.png" width="242" height="118" alt="Raw Amber: 4 Amber Chip" loading="lazy"><figcaption><b>Raw Amber</b></figcaption></figure></div>
 <div class="note"><b>Good to know</b>The way back brings you to the portal you last entered. Mounts travel with their rider and pets with their owner, but wild island animals never leave the island. Ruined bone arches in the Overworld show what a portal looks like; the missing bones and something to light it lie around them.</div>
-<div class="grid"><figure class="shot card"><img src="img/overworld-arch-plains-a.jpg" alt="A ruined bone arch in the Overworld." loading="lazy"><figcaption style="display:block">A ruined bone arch in the Overworld.</figcaption></figure><figure class="shot card"><img src="img/coast-life-amber-arrival-north.jpg" alt="The Amber Shore, where every journey begins." loading="lazy"><figcaption style="display:block">The Amber Shore, where every journey begins.</figcaption></figure></div>
-<div class="warn"><b>The first night</b>No zombies or creepers live on the island. Meat eaters do, and they come for people. The base camp of the expedition is on the same shore: look for smoke.</div>
+<ul class="grid"><li class="card"><figure class="shot"><img src="img/ow-arch.jpg" alt="A ruined bone arch" loading="lazy"><figcaption>A ruined bone arch</figcaption></figure><div class="body"><h3>A ruined bone arch</h3><p>It needs only a few bones more.</p></div></li>
+<li class="card"><figure class="shot"><img src="img/amber-shore.jpg" alt="The Amber Shore" loading="lazy"><figcaption>The Amber Shore</figcaption></figure><div class="body"><h3>The Amber Shore</h3><p>Where every journey begins.</p></div></li></ul>
+<div class="warn"><b>The first night</b>No zombies or creepers live on the island. Meat eaters do, and they come for people. The <a href="people.html">base camp</a> of the expedition is on the same shore: look for smoke.</div>
 
 <h2 id="first">2. From fossil to hatchling</h2>
 <p>Four machines stand between a bone in the rock and a living animal. All four burn <b>Ember Shards</b> from Ember Ore at full speed, or coal at a quarter of it.</p>
-<figure class="shot wide"><img src="img/m5-machines-near.jpg" alt="Gene Splicer, Amber Extractor, Incubator and Cleaning Bench." loading="lazy"><figcaption>Gene Splicer, Amber Extractor, Incubator and Cleaning Bench.</figcaption></figure>
+<figure class="shot wide"><img src="img/machines.jpg" alt="Cleaning Bench, Amber Extractor, Gene Splicer and Incubator." loading="lazy"><figcaption>Cleaning Bench, Amber Extractor, Gene Splicer and Incubator.</figcaption></figure>
+<div class="recipes"><figure class="recipe" id="r-cleaning_bench" style="width:264px"><img class="px" src="img/recipes/cleaning_bench.png" width="242" height="118" alt="Cleaning Bench: 2 Iron Ingot, White Wool, 3 Oak Planks, 2 Bone, Furnace" loading="lazy"><figcaption><b>Cleaning Bench</b></figcaption></figure>
+<figure class="recipe" id="r-amber_extractor" style="width:264px"><img class="px" src="img/recipes/amber_extractor.png" width="242" height="118" alt="Amber Extractor: 3 Iron Ingot, Redstone Dust, Glass, Raw Amber, 2 Smooth Stone, Furnace" loading="lazy"><figcaption><b>Amber Extractor</b></figcaption></figure>
+<figure class="recipe" id="r-gene_splicer" style="width:264px"><img class="px" src="img/recipes/gene_splicer.png" width="242" height="118" alt="Gene Splicer: 2 Iron Ingot, Glass, 2 Empty Vial, Block of Redstone, 2 Smooth Stone, Furnace" loading="lazy"><figcaption><b>Gene Splicer</b></figcaption></figure>
+<figure class="recipe" id="r-incubator" style="width:264px"><img class="px" src="img/recipes/incubator.png" width="242" height="118" alt="Incubator: 2 Iron Ingot, Amber Lantern, 2 Glass, 2 Smooth Stone, Furnace" loading="lazy"><figcaption><b>Incubator</b></figcaption></figure></div>
 
 <h3>Find fossils</h3>
 <ul>
@@ -39,7 +52,10 @@
 <li>A <b>Sieve</b> takes a block of sand, gravel or ash and gives amber chips, teeth and shards.</li>
 <li>Which species a layer holds differs: the giants and the great hunters lie deepest.</li>
 </ul>
-<div class="recipes"><div class="recipe"><b>Flint Chisel</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Flint</i><i>Stick</i></span></div><div class="recipe"><b>Iron Chisel</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Iron Ingot</i><i>Stick</i></span></div><div class="recipe"><b>Diamond Chisel</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Diamond</i><i>Stick</i></span></div><div class="recipe"><b>Fine Brush</b><span class="loose">Brush + String + String + Amber Chip</span></div><div class="recipe"><b>Sieve</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Planks</i><i>String</i><i>Planks</i><i>Planks</i><i>String</i><i>Planks</i><i>Stick</i><i class="none"></i><i>Stick</i></span></div><div class="recipe"><b>Rock Hammer</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Iron Ingot</i><i>Iron Ingot</i><i>Iron Ingot</i><i>Stick</i><i>Iron Ingot</i><i class="none"></i><i>Stick</i><i class="none"></i></span></div></div>
+<div class="recipes"><figure class="recipe" id="r-flint_chisel" style="width:264px"><img class="px" src="img/recipes/flint_chisel.png" width="242" height="118" alt="Flint Chisel: Flint, Stick" loading="lazy"><figcaption><b>Flint Chisel</b></figcaption></figure>
+<figure class="recipe" id="r-fine_brush" style="width:264px"><img class="px" src="img/recipes/fine_brush.png" width="242" height="118" alt="Fine Brush: Brush, 2 String, Amber Chip" loading="lazy"><figcaption><b>Fine Brush</b></figcaption></figure>
+<figure class="recipe" id="r-sieve" style="width:264px"><img class="px" src="img/recipes/sieve.png" width="242" height="118" alt="Sieve: 4 Oak Planks, 2 String, 2 Stick" loading="lazy"><figcaption><b>Sieve</b></figcaption></figure>
+<figure class="recipe" id="r-rock_hammer" style="width:264px"><img class="px" src="img/recipes/rock_hammer.png" width="242" height="118" alt="Rock Hammer: 5 Iron Ingot, 2 Stick" loading="lazy"><figcaption><b>Rock Hammer</b></figcaption></figure></div>
 
 <h3>The steps</h3>
 <ol class="steps">
@@ -48,11 +64,15 @@
 <li><p><b>Complete a genome.</b> Put a Genome Disc into the Gene Splicer and add clean fossils or samples of <i>one</i> species until it reads 100 %. A tooth gives 6 %, a claw or rib 8 %, a vertebra 9 %, a bone plate 10 %, a skull 18 %.</p></li>
 <li><p><b>Fill gaps if you must.</b> Frog, chicken or lizard DNA adds 10 % each. Up to 30 % is safe. Beyond that the egg may become an aberration, and every vial may leave a quirk.</p></li>
 <li><p><b>Let the egg form.</b> The complete disc, an Egg Shell and Nutrient Gel go into the Incubator. This works on the island only. Each egg takes 25 % off the disc.</p></li>
-<li><p><b>Hatch it.</b> Leave the egg in the Incubator at 28 to 36 °C: three minutes on embers. Or set it down beside a fire or a lit campfire, under a roof when it rains.</p></li>
+<li><p><b>Hatch it.</b> Leave the egg in the Incubator at 28 to 36 °C: three minutes on embers. Or set it down on the island within two blocks of a fire or a lit campfire, under a roof when it rains.</p></li>
 </ol>
 <div class="note"><b>Temperature decides the sex</b>At 30.5 °C or less every hatchling is female, at 33.5 °C or more male, at 32 °C it is half and half.</div>
-<div class="recipes"><div class="recipe"><b>Cleaning Bench</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Wool</i><i>Iron Ingot</i><i>Planks</i><i>Planks</i><i>Planks</i><i>Bone</i><i>Furnace</i><i>Bone</i></span></div><div class="recipe"><b>Amber Extractor</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Redstone</i><i>Iron Ingot</i><i>Glass</i><i>Raw Amber</i><i>Iron Ingot</i><i>Smooth Stone</i><i>Furnace</i><i>Smooth Stone</i></span></div><div class="recipe"><b>Gene Splicer</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Glass</i><i>Iron Ingot</i><i>Empty Vial</i><i>Redstone Block</i><i>Empty Vial</i><i>Smooth Stone</i><i>Furnace</i><i>Smooth Stone</i></span></div><div class="recipe"><b>Incubator</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Amber Lantern</i><i>Iron Ingot</i><i>Glass</i><i class="none"></i><i>Glass</i><i>Smooth Stone</i><i>Furnace</i><i>Smooth Stone</i></span></div><div class="recipe"><b>Amber Lantern</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Nugget</i><i>Bone</i><i>Iron Nugget</i><i>Raw Amber</i><i>Torch</i><i>Raw Amber</i><i>Iron Nugget</i><i>Bone</i><i>Iron Nugget</i></span></div><div class="recipe"><b>Empty Vial (3)</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Amber Chip</i><i>Glass</i><i>Glass</i></span></div><div class="recipe"><b>Flint Drill Bit</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Nugget</i><i>Flint</i><i>Iron Nugget</i><i class="none"></i><i>Flint</i><i class="none"></i></span></div><div class="recipe"><b>Genome Disc</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Nugget</i><i>Amber Chip</i><i>Iron Nugget</i><i>Amber Chip</i><i>Redstone</i><i>Amber Chip</i><i>Iron Nugget</i><i>Amber Chip</i><i>Iron Nugget</i></span></div><div class="recipe"><b>Egg Shell (2)</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i class="none"></i><i>Bone Meal</i><i class="none"></i><i>Bone Meal</i><i>Clay Ball</i><i>Bone Meal</i><i class="none"></i><i>Bone Meal</i><i class="none"></i></span></div><div class="recipe"><b>Nutrient Gel</b><span class="loose">Glass Bottle + Bone Meal + 2 green plants (leaves, saplings, kelp, fern, vine, moss)</span></div></div>
-<div class="grid"><figure class="shot card"><img src="img/m5-bench-tar.jpg" alt="Cleaning Bench: fossil, chisel, fuel." loading="lazy"><figcaption style="display:block">Cleaning Bench: fossil, chisel, fuel.</figcaption></figure><figure class="shot card"><img src="img/m5-extractor-amber.jpg" alt="Amber Extractor: on embers at full speed." loading="lazy"><figcaption style="display:block">Amber Extractor: on embers at full speed.</figcaption></figure><figure class="shot card"><img src="img/m5-splicer-mixed.jpg" alt="Gene Splicer: a genome at 100 %." loading="lazy"><figcaption style="display:block">Gene Splicer: a genome at 100 %.</figcaption></figure><figure class="shot card"><img src="img/m5-incubator-forming.jpg" alt="Incubator: an egg forms." loading="lazy"><figcaption style="display:block">Incubator: an egg forms.</figcaption></figure></div>
+<div class="recipes"><figure class="recipe" id="r-empty_vial" style="width:264px"><img class="px" src="img/recipes/empty_vial.png" width="242" height="118" alt="Empty Vial: Amber Chip, 2 Glass" loading="lazy"><figcaption><b>Empty Vial × 3</b></figcaption></figure>
+<figure class="recipe" id="r-flint_drill_bit" style="width:264px"><img class="px" src="img/recipes/flint_drill_bit.png" width="242" height="118" alt="Flint Drill Bit: 2 Iron Nugget, 2 Flint" loading="lazy"><figcaption><b>Flint Drill Bit</b></figcaption></figure>
+<figure class="recipe" id="r-genome_disc" style="width:264px"><img class="px" src="img/recipes/genome_disc.png" width="242" height="118" alt="Genome Disc: 4 Iron Nugget, 4 Amber Chip, Redstone Dust" loading="lazy"><figcaption><b>Genome Disc</b></figcaption></figure>
+<figure class="recipe" id="r-egg_shell" style="width:264px"><img class="px" src="img/recipes/egg_shell.png" width="242" height="118" alt="Egg Shell: 4 Bone Meal, Clay Ball" loading="lazy"><figcaption><b>Egg Shell × 2</b></figcaption></figure>
+<figure class="recipe" id="r-nutrient_gel" style="width:264px"><img class="px" src="img/recipes/nutrient_gel.png" width="242" height="118" alt="Nutrient Gel: Glass Bottle, Bone Meal, 2 Jungle Leaves" loading="lazy"><figcaption><b>Nutrient Gel</b></figcaption></figure></div>
+<p>How each machine looks inside, and all better chisels and drill bits: <a href="crafting.html#machines">Crafting</a>.</p>
 <div class="scroll"><table>
 <tr><th>Machine</th><th>What goes in</th><th>On embers</th><th>On coal</th></tr>
 <tr><td>Cleaning Bench</td><td>fossil, chisel, fuel</td><td>10 s</td><td>40 s</td></tr>
@@ -69,25 +89,31 @@
 <li><p><b>Read:</b> use it with nothing in front of you, or sneak and use it, to open the book.</p></li>
 <li><p><b>Fill it:</b> a page grows in three steps. Come near a species and it is <i>met</i>; scan one and it is <i>scanned</i>; see one hatch and it is <i>hatched</i>. Each step adds what you need to know next.</p></li>
 </ol>
-<div class="recipes"><div class="recipe"><b>Field Guide</b><span class="craft" style="grid-template-columns:repeat(2, 1fr)"><i>Amber Chip</i><i>Feather</i><i>Book</i><i>Ink Sac</i></span></div></div>
-<div class="grid"><figure class="shot card"><img src="img/m6-scan-animal.jpg" alt="A scan of a young Triceratops." loading="lazy"><figcaption style="display:block">A scan of a young Triceratops.</figcaption></figure><figure class="shot card"><img src="img/m6-index.jpg" alt="The index shows whom you have met." loading="lazy"><figcaption style="display:block">The index shows whom you have met.</figcaption></figure><figure class="shot card"><img src="img/m6-page-met.jpg" alt="A page: what it eats, where it lives, how big it is beside you." loading="lazy"><figcaption style="display:block">A page: what it eats, where it lives, how big it is beside you.</figcaption></figure></div>
+<div class="recipes"><figure class="recipe" id="r-field_guide" style="width:264px"><img class="px" src="img/recipes/field_guide.png" width="242" height="118" alt="Field Guide: Amber Chip, Dinosaur Feather, Book, Ink Sac" loading="lazy"><figcaption><b>Field Guide</b></figcaption></figure></div>
+<ul class="grid"><li class="card"><figure class="shot"><img src="img/ui-scan.jpg" alt="A scan" loading="lazy"><figcaption>A scan</figcaption></figure><div class="body"><h3>A scan</h3><p>What an animal is, and how it feels.</p></div></li>
+<li class="card"><figure class="shot"><img src="img/ui-guide.jpg" alt="The index" loading="lazy"><figcaption>The index</figcaption></figure><div class="body"><h3>The index</h3><p>It shows whom you have met.</p></div></li>
+<li class="card"><figure class="shot"><img src="img/ui-guide-page.jpg" alt="A page" loading="lazy"><figcaption>A page</figcaption></figure><div class="body"><h3>A page</h3><p>What it eats, where it lives, how big it is beside you.</p></div></li></ul>
 
 <h2 id="taming">4. Taming</h2>
 <ol class="steps">
 <li><p><b>Find out what it eats.</b> Plant eaters take leaves, crops, apples, flowers and saplings. Meat eaters take any meat, fish eaters any fish.</p></li>
 <li><p><b>Feed it by hand</b>, or throw the food down near it. It must be awake.</p></li>
 <li><p><b>Wait two minutes</b> between meals. Only then does the next one count. Hearts show that it did.</p></li>
-<li><p><b>Go on</b> until the game says it trusts you now. A Dodo takes 2 meals, a Compsognathus 3, most between 5 and 8, the largest 10. A young wild one needs half as many.</p></li>
+<li><p><b>Go on</b> until the game says it trusts you now. A Dodo takes 2 meals, a Compsognathus 3, most between 5 and 8, the largest 10. A young wild one needs half as many. <a href="dinosaurs.html">All numbers</a></p></li>
 </ol>
 <div class="note"><b>The short way</b>A hatchling that has no herd takes the first person who feeds it as its parent: one meal. That is why hatching your own is worth the machines.</div>
 <div class="warn"><b>Two exceptions</b>A grown wild <b>Tyrannosaurus</b> takes no food from anybody. Fight it down to a fifth of its health; it then yields for one minute. Use a <b>Primal Heart</b> on it in that time. The heart lies in a heartstone deep in the Silent Strata, and you can hear it beat through the rock. The <b>Mosasaurus</b> is never tamed.</div>
-<p>A <b>Tranquiliser Bow</b> does not tame. Its darts slow an animal and, with enough of them (one for the small, four for the largest), put it to sleep: for a safe retreat, or for a tissue sample with a Syringe.</p>
-<div class="recipes"><div class="recipe"><b>Tranquiliser Bow</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i class="none"></i><i>Bone</i><i>String</i><i>Empty Vial</i><i class="none"></i><i>String</i><i class="none"></i><i>Bone</i><i>String</i></span></div><div class="recipe"><b>Tranquiliser Dart (4)</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Iron Nugget</i><i>Sedative flower: poppy and its island kin</i><i>Feather</i></span></div><div class="recipe"><b>Syringe</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i class="none"></i><i class="none"></i><i>Iron Nugget</i><i class="none"></i><i>Empty Vial</i><i class="none"></i><i>Iron Ingot</i><i class="none"></i><i class="none"></i></span></div><div class="recipe"><b>Feeding Trough</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Planks</i><i class="none"></i><i>Planks</i><i>Planks</i><i>Planks</i><i>Planks</i><i>Stick</i><i class="none"></i><i>Stick</i></span></div></div>
+<p>A <b>Tranquiliser Bow</b> does not tame. Its darts slow an animal and, with enough of them (one for the small, four for the largest), put it to sleep: for a safe retreat, or for a tissue sample with a Syringe. Such a sample holds the whole genome.</p>
+<div class="recipes"><figure class="recipe" id="r-tranquiliser_bow" style="width:264px"><img class="px" src="img/recipes/tranquiliser_bow.png" width="242" height="118" alt="Tranquiliser Bow: 2 Bone, 3 String, Empty Vial" loading="lazy"><figcaption><b>Tranquiliser Bow</b></figcaption></figure>
+<figure class="recipe" id="r-tranquiliser_dart" style="width:264px"><img class="px" src="img/recipes/tranquiliser_dart.png" width="242" height="118" alt="Tranquiliser Dart: Iron Nugget, Poppy, Dinosaur Feather" loading="lazy"><figcaption><b>Tranquiliser Dart × 4</b></figcaption></figure>
+<figure class="recipe" id="r-syringe" style="width:264px"><img class="px" src="img/recipes/syringe.png" width="242" height="118" alt="Syringe: Iron Nugget, Empty Vial, Iron Ingot" loading="lazy"><figcaption><b>Syringe</b></figcaption></figure>
+<figure class="recipe" id="r-feeding_trough" style="width:264px"><img class="px" src="img/recipes/feeding_trough.png" width="242" height="118" alt="Feeding Trough: 5 Oak Planks, 2 Stick" loading="lazy"><figcaption><b>Feeding Trough</b></figcaption></figure></div>
 
 <h2 id="riding">5. Riding, orders, work</h2>
 <ol class="steps">
 <li><p><b>Saddle it.</b> The animal must be yours and grown. Use the saddle of its size on it; a wrong one tells you which it needs. Shears take a saddle off.</p></li>
-<li><p><b>Mount</b> by using it again. Steer by looking, sprint to run, sneak to get off.</p></li>
+<li><p><b>Mount</b> by using it again. <kbd>W</kbd> and <kbd>S</kbd> go forward and back, <kbd>A</kbd> and <kbd>D</kbd> step aside, and you steer by looking. Sprint to run, sneak to get off.</p></li>
+<li><p><b>Jump</b> does what the animal can: a Utahraptor leaps, a terror bird kicks, a Parasaurolophus sounds its horn. Some ram by sprinting: Triceratops, Carnotaurus, woolly rhino.</p></li>
 <li><p><b>In the air</b> a Pteranodon flies where you look: forward beats the wings, back brakes, neither glides. Jump takes off.</p></li>
 <li><p><b>In the water</b> a Spinosaurus or an Elasmosaurus dives with the jump key and follows your eyes.</p></li>
 </ol>
@@ -97,9 +123,13 @@
 <tr><td>Medium</td><td>Parasaurolophus, Carnotaurus, Pachyrhinosaurus, Elasmosaurus, mammoth, woolly rhino</td></tr>
 <tr><td>Large</td><td>Triceratops, Tyrannosaurus, Spinosaurus</td></tr>
 <tr><td>Travelling Platform</td><td>Brachiosaurus: seats for you and three guests, with trunks</td></tr>
-<tr><td>Chests (up to two)</td><td>Stegosaurus, Ankylosaurus, Pachyrhinosaurus, mammoth</td></tr>
+<tr><td>Chests, up to two</td><td>Stegosaurus, Ankylosaurus, Pachyrhinosaurus, mammoth</td></tr>
 </table></div>
-<div class="recipes"><div class="recipe"><b>Small Dinosaur Saddle</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Leather</i><i>Wool</i><i>Leather</i><i>Iron Ingot</i><i class="none"></i><i>Iron Ingot</i></span></div><div class="recipe"><b>Medium Dinosaur Saddle</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Leather</i><i>Leather</i><i>Leather</i><i>Leather</i><i>Wool</i><i>Leather</i><i>Iron Ingot</i><i class="none"></i><i>Iron Ingot</i></span></div><div class="recipe"><b>Large Dinosaur Saddle</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Dinosaur Hide</i><i>Dinosaur Hide</i><i>Dinosaur Hide</i><i>Dinosaur Hide</i><i>Medium Dinosaur Saddle</i><i>Dinosaur Hide</i><i>Iron Ingot</i><i>Chain</i><i>Iron Ingot</i></span></div><div class="recipe"><b>Travelling Platform</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Fence</i><i>Ladder</i><i>Fence</i><i>Planks</i><i>Planks</i><i>Planks</i><i>Dinosaur Hide</i><i>Chest</i><i>Dinosaur Hide</i></span></div><div class="recipe"><b>Dinosaur Whistle</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Bone</i><i>Bone</i><i class="none"></i><i>Bone</i><i>Amber Chip</i><i>Bone</i><i class="none"></i><i class="none"></i><i>String</i></span></div></div>
+<div class="recipes"><figure class="recipe" id="r-small_dinosaur_saddle" style="width:264px"><img class="px" src="img/recipes/small_dinosaur_saddle.png" width="242" height="118" alt="Small Dinosaur Saddle: 2 Leather, White Wool, 2 Iron Ingot" loading="lazy"><figcaption><b>Small Dinosaur Saddle</b></figcaption></figure>
+<figure class="recipe" id="r-dinosaur_saddle" style="width:264px"><img class="px" src="img/recipes/dinosaur_saddle.png" width="242" height="118" alt="Medium Dinosaur Saddle: 5 Leather, White Wool, 2 Iron Ingot" loading="lazy"><figcaption><b>Medium Dinosaur Saddle</b></figcaption></figure>
+<figure class="recipe" id="r-large_dinosaur_saddle" style="width:264px"><img class="px" src="img/recipes/large_dinosaur_saddle.png" width="242" height="118" alt="Large Dinosaur Saddle: 5 Dinosaur Hide, Medium Dinosaur Saddle, 2 Iron Ingot, Chain" loading="lazy"><figcaption><b>Large Dinosaur Saddle</b></figcaption></figure>
+<figure class="recipe" id="r-travelling_platform" style="width:264px"><img class="px" src="img/recipes/travelling_platform.png" width="242" height="118" alt="Travelling Platform: 2 Oak Fence, Ladder, 3 Oak Planks, 2 Dinosaur Hide, Chest" loading="lazy"><figcaption><b>Travelling Platform</b></figcaption></figure>
+<figure class="recipe" id="r-dinosaur_whistle" style="width:264px"><img class="px" src="img/recipes/dinosaur_whistle.png" width="242" height="118" alt="Dinosaur Whistle: 4 Bone, Amber Chip, String" loading="lazy"><figcaption><b>Dinosaur Whistle</b></figcaption></figure></div>
 <h3>The whistle</h3>
 <p>Sneak and use the <b>Dinosaur Whistle</b> to choose an order: <b>Follow, Stay, Guard, Attack, Work</b>. Use it to give that order to all your animals within 32 blocks, or to the one you point at. For Attack point at the enemy, for Work at the place. Without a whistle, sneak and use an empty hand on an animal to switch between Follow and Stay.</p>
 <div class="scroll"><table>
@@ -119,36 +149,53 @@
 <li><p><b>Growing up:</b> hatchling, juvenile, adult: one Minecraft day for each stage.</p></li>
 </ol>
 <p><b>Five genes</b> are inherited, each from one parent at random: size, speed, health, strength and colouring. Wild animals lie between 30 and 70 of 100; only breeding gets further. Each gene has a chance of 1 in 10 to mutate. Young of close relatives are weaker.</p>
-<p><b>Colourings:</b> Common, Dusky, Sandy, Russet, and the rare Dark (2 %) and Pale (1 %).</p>
-<p><b>Mood matters.</b> A full belly, the plants of its home, room for the herd, toys and its favourite plant make an animal content. A hungry, unhappy one breaks out of a weak pen.</p>
-<div class="recipes"><div class="recipe"><b>Nest</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Stick</i><i class="none"></i><i>Stick</i><i>Leaves</i><i>Leaves</i><i>Leaves</i><i>Stick</i><i>Stick</i><i>Stick</i></span></div><div class="recipe"><b>Growth Tonic</b><span class="loose">Nutrient Gel + Sugar + Bone Meal + Ember Shard</span></div><div class="recipe"><b>Stasis Tonic</b><span class="loose">Nutrient Gel + Packed Ice + Amber Chip + Amber Chip</span></div><div class="recipe"><b>Dinosaur Medicine</b><span class="loose">Nutrient Gel + Honey Bottle + a small flower + Paper</span></div><div class="recipe"><b>Chew Bone</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Bone</i><i class="none"></i><i>Bone</i><i class="none"></i><i>Bone Block</i><i class="none"></i><i>Bone</i><i class="none"></i><i>Bone</i></span></div><div class="recipe"><b>Amber Lens</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i class="none"></i><i>Amber Chip</i><i class="none"></i><i>Amber Chip</i><i>Glass Pane</i><i>Amber Chip</i><i class="none"></i><i>Bone</i><i class="none"></i></span></div></div>
+<p><b>Colourings:</b> Common (60 %), Dusky and Sandy (13 % each), Russet (11 %), and the rare Dark (2 %) and Pale (1 %).</p>
+<p><b>Mood matters.</b> A full belly, the plants of its home, room for the herd, toys and its <a href="world.html#plants">favourite plant</a> make an animal content. A hungry, unhappy one breaks out of a weak pen.</p>
+<figure class="shot wide"><img src="img/pen.jpg" alt="A Heavy Fence holds a Triceratops." loading="lazy"><figcaption>A Heavy Fence holds a Triceratops.</figcaption></figure>
+<div class="note"><b>Shells of amber</b>Whoever has seen every species hatch gets something for it: one egg in four, made or laid near by, has a shell of amber. It hatches in half the time and needs neither fire nor roof.</div>
+<div class="recipes"><figure class="recipe" id="r-nest" style="width:264px"><img class="px" src="img/recipes/nest.png" width="242" height="118" alt="Nest: 5 Stick, 3 Jungle Leaves" loading="lazy"><figcaption><b>Nest</b></figcaption></figure>
+<figure class="recipe" id="r-growth_tonic" style="width:264px"><img class="px" src="img/recipes/growth_tonic.png" width="242" height="118" alt="Growth Tonic: Nutrient Gel, Sugar, Bone Meal, Ember Shard" loading="lazy"><figcaption><b>Growth Tonic</b></figcaption></figure>
+<figure class="recipe" id="r-stasis_tonic" style="width:264px"><img class="px" src="img/recipes/stasis_tonic.png" width="242" height="118" alt="Stasis Tonic: Nutrient Gel, Packed Ice, 2 Amber Chip" loading="lazy"><figcaption><b>Stasis Tonic</b></figcaption></figure>
+<figure class="recipe" id="r-dinosaur_medicine" style="width:264px"><img class="px" src="img/recipes/dinosaur_medicine.png" width="242" height="118" alt="Dinosaur Medicine: Nutrient Gel, Honey Bottle, Dandelion, Paper" loading="lazy"><figcaption><b>Dinosaur Medicine</b></figcaption></figure>
+<figure class="recipe" id="r-chew_bone" style="width:264px"><img class="px" src="img/recipes/chew_bone.png" width="242" height="118" alt="Chew Bone: 4 Bone, Bone Block" loading="lazy"><figcaption><b>Chew Bone</b></figcaption></figure>
+<figure class="recipe" id="r-amber_lens" style="width:264px"><img class="px" src="img/recipes/amber_lens.png" width="242" height="118" alt="Amber Lens: 3 Amber Chip, Glass Pane, Bone" loading="lazy"><figcaption><b>Amber Lens</b></figcaption></figure></div>
 
 <h2 id="births">7. Sacs, thrown eggs, hosts</h2>
-<p>Not every animal comes from an egg in an Incubator. The Field Guide says which way a species takes.</p>
+<p>Not every animal comes from an egg in an Incubator. The Field Guide says which way a species takes. All of them work on the island only.</p>
 <div class="scroll"><table>
 <tr><th>Way</th><th>Who</th><th>How</th></tr>
-<tr><td>Spawn sac</td><td>Elasmosaurus, Mosasaurus, coelacanth, ammonite, nautilus, trilobite, Diplocaulus</td><td>The Incubator makes a sac without a shell. Let it sink in the island's water where it is deep and wide enough for the species; it grows there in 5 minutes. Elsewhere it waits and tells you why.</td></tr>
+<tr><td>Spawn sac</td><td>Elasmosaurus, Mosasaurus, coelacanth, ammonite, nautilus, trilobite, Diplocaulus</td><td>The Incubator makes a sac without a shell. Let it sink in the island’s water where it is deep and wide enough; it grows there in 5 minutes. Elsewhere it waits and tells you why.</td></tr>
 <tr><td>Thrown egg</td><td>Terror bird, Dodo</td><td>Throw the egg. On hard ground 1 in 4 hatches; on something soft (hay, moss, wool, leaves, snow) 3 in 4; with a fire beside it as well, every one.</td></tr>
-<tr><td>Host</td><td>Sabre-toothed cat (wolf, panda), mammoth (cow, horse, camel), woolly rhino (horse, donkey, mule), giant deer (cow, mooshroom, goat)</td><td>The Incubator makes an embryo. Give it to a grown host that you led through the bone portal yourself, and feed the host three times. Eight minutes.</td></tr>
-<tr><td>Bucket</td><td>The small ones of the water, and some hatchlings</td><td>Use a water bucket on it to carry it.</td></tr>
+<tr><td>Host</td><td>Sabre-toothed cat (wolf, panda), mammoth (cow, horse, camel), woolly rhino (horse, donkey, mule), giant deer (cow, mooshroom, goat)</td><td>The Incubator makes an embryo, also without a shell. Give it to a grown host that you led through the bone portal yourself, and feed the host three times. Eight minutes.</td></tr>
 </table></div>
-<figure class="shot wide"><img src="img/hatch-sacs-stages.jpg" alt="Spawn sacs on the ground of the lagoon, at four stages." loading="lazy"><figcaption>Spawn sacs on the ground of the lagoon, at four stages.</figcaption></figure>
-
-<h2 id="camp">8. The camp</h2>
-<p>The expedition's base camp stands on the Amber Shore, above the beach, a short walk from where you arrive. Talk to its people and read the notice board: three new notes a day. Quests and notes raise your <b>standing</b> and earn tokens for goods and services.</p>
+<h3>How deep and wide the water has to be</h3>
 <div class="scroll"><table>
-<tr><th>Standing</th><th>What opens</th></tr>
-<tr><td>Stranger</td><td>The cook feeds anybody.</td></tr>
-<tr><td>Known Face</td><td>More goods; the mechanic mends tools.</td></tr>
-<tr><td>Pair of Hands</td><td>The ranger treats tame animals; Dr. Finch reads bones.</td></tr>
-<tr><td>One of Us</td><td>Services at half price.</td></tr>
-<tr><td>Name on the Flag</td><td>Services for nothing.</td></tr>
+<tr><th>Species</th><th>Blocks deep</th><th>Blocks wide</th></tr>
+<tr><td>Nautilus, trilobite, Diplocaulus</td><td>2</td><td>3</td></tr>
+<tr><td>Coelacanth</td><td>4</td><td>4</td></tr>
+<tr><td>Ammonite</td><td>5</td><td>4</td></tr>
+<tr><td>Elasmosaurus</td><td>6</td><td>9</td></tr>
+<tr><td>Mosasaurus</td><td>30</td><td>25</td></tr>
 </table></div>
-<p>More on the people and on what happens around them: <a href="world.html">People &amp; events</a>.</p>
+<figure class="shot wide"><img src="img/eggs.jpg" alt="Eggs of some of the species." loading="lazy"><figcaption>Eggs of some of the species.</figcaption></figure>
 
-<h2 id="recipes">All recipes</h2>
-<p class="dim">Rows are rows of the crafting grid. "Planks", "Wool", "Leaves" and "Feather" mean any kind. Dinosaur Hide is dropped by most larger animals; Meteoric Iron is dug from fresh meteor craters.</p>
-<div class="recipes"><div class="recipe"><b>Primal Igniter</b><span class="loose">Raw Amber + Flint and Steel</span></div><div class="recipe"><b>Raw Amber</b><span class="craft" style="grid-template-columns:repeat(2, 1fr)"><i>Amber Chip</i><i>Amber Chip</i><i>Amber Chip</i><i>Amber Chip</i></span></div><div class="recipe"><b>Field Guide</b><span class="craft" style="grid-template-columns:repeat(2, 1fr)"><i>Amber Chip</i><i>Feather</i><i>Book</i><i>Ink Sac</i></span></div><div class="recipe"><b>Flint Chisel</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Flint</i><i>Stick</i></span></div><div class="recipe"><b>Iron Chisel</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Iron Ingot</i><i>Stick</i></span></div><div class="recipe"><b>Diamond Chisel</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Diamond</i><i>Stick</i></span></div><div class="recipe"><b>Meteoric Chisel</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Meteoric Iron</i><i>Meteoric Iron</i><i>Diamond Chisel</i></span></div><div class="recipe"><b>Fine Brush</b><span class="loose">Brush + String + String + Amber Chip</span></div><div class="recipe"><b>Sieve</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Planks</i><i>String</i><i>Planks</i><i>Planks</i><i>String</i><i>Planks</i><i>Stick</i><i class="none"></i><i>Stick</i></span></div><div class="recipe"><b>Rock Hammer</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Iron Ingot</i><i>Iron Ingot</i><i>Iron Ingot</i><i>Stick</i><i>Iron Ingot</i><i class="none"></i><i>Stick</i><i class="none"></i></span></div><div class="recipe"><b>Cleaning Bench</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Wool</i><i>Iron Ingot</i><i>Planks</i><i>Planks</i><i>Planks</i><i>Bone</i><i>Furnace</i><i>Bone</i></span></div><div class="recipe"><b>Amber Extractor</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Redstone</i><i>Iron Ingot</i><i>Glass</i><i>Raw Amber</i><i>Iron Ingot</i><i>Smooth Stone</i><i>Furnace</i><i>Smooth Stone</i></span></div><div class="recipe"><b>Gene Splicer</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Glass</i><i>Iron Ingot</i><i>Empty Vial</i><i>Redstone Block</i><i>Empty Vial</i><i>Smooth Stone</i><i>Furnace</i><i>Smooth Stone</i></span></div><div class="recipe"><b>Incubator</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Ingot</i><i>Amber Lantern</i><i>Iron Ingot</i><i>Glass</i><i class="none"></i><i>Glass</i><i>Smooth Stone</i><i>Furnace</i><i>Smooth Stone</i></span></div><div class="recipe"><b>Amber Lantern</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Nugget</i><i>Bone</i><i>Iron Nugget</i><i>Raw Amber</i><i>Torch</i><i>Raw Amber</i><i>Iron Nugget</i><i>Bone</i><i>Iron Nugget</i></span></div><div class="recipe"><b>Empty Vial (3)</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Amber Chip</i><i>Glass</i><i>Glass</i></span></div><div class="recipe"><b>Flint Drill Bit</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Nugget</i><i>Flint</i><i>Iron Nugget</i><i class="none"></i><i>Flint</i><i class="none"></i></span></div><div class="recipe"><b>Iron Drill Bit</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Nugget</i><i>Iron Ingot</i><i>Iron Nugget</i><i class="none"></i><i>Iron Ingot</i><i class="none"></i></span></div><div class="recipe"><b>Diamond Drill Bit</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Nugget</i><i>Diamond</i><i>Iron Nugget</i><i class="none"></i><i>Diamond</i><i class="none"></i></span></div><div class="recipe"><b>Genome Disc</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Iron Nugget</i><i>Amber Chip</i><i>Iron Nugget</i><i>Amber Chip</i><i>Redstone</i><i>Amber Chip</i><i>Iron Nugget</i><i>Amber Chip</i><i>Iron Nugget</i></span></div><div class="recipe"><b>Egg Shell (2)</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i class="none"></i><i>Bone Meal</i><i class="none"></i><i>Bone Meal</i><i>Clay Ball</i><i>Bone Meal</i><i class="none"></i><i>Bone Meal</i><i class="none"></i></span></div><div class="recipe"><b>Nutrient Gel</b><span class="loose">Glass Bottle + Bone Meal + 2 green plants (leaves, saplings, kelp, fern, vine, moss)</span></div><div class="recipe"><b>Ember Core</b><span class="loose">9 Ember Shards, a full grid</span></div><div class="recipe"><b>Nest</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Stick</i><i class="none"></i><i>Stick</i><i>Leaves</i><i>Leaves</i><i>Leaves</i><i>Stick</i><i>Stick</i><i>Stick</i></span></div><div class="recipe"><b>Feeding Trough</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Planks</i><i class="none"></i><i>Planks</i><i>Planks</i><i>Planks</i><i>Planks</i><i>Stick</i><i class="none"></i><i>Stick</i></span></div><div class="recipe"><b>Dinosaur Whistle</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Bone</i><i>Bone</i><i class="none"></i><i>Bone</i><i>Amber Chip</i><i>Bone</i><i class="none"></i><i class="none"></i><i>String</i></span></div><div class="recipe"><b>Small Dinosaur Saddle</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Leather</i><i>Wool</i><i>Leather</i><i>Iron Ingot</i><i class="none"></i><i>Iron Ingot</i></span></div><div class="recipe"><b>Medium Dinosaur Saddle</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Leather</i><i>Leather</i><i>Leather</i><i>Leather</i><i>Wool</i><i>Leather</i><i>Iron Ingot</i><i class="none"></i><i>Iron Ingot</i></span></div><div class="recipe"><b>Large Dinosaur Saddle</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Dinosaur Hide</i><i>Dinosaur Hide</i><i>Dinosaur Hide</i><i>Dinosaur Hide</i><i>Medium Dinosaur Saddle</i><i>Dinosaur Hide</i><i>Iron Ingot</i><i>Chain</i><i>Iron Ingot</i></span></div><div class="recipe"><b>Travelling Platform</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Fence</i><i>Ladder</i><i>Fence</i><i>Planks</i><i>Planks</i><i>Planks</i><i>Dinosaur Hide</i><i>Chest</i><i>Dinosaur Hide</i></span></div><div class="recipe"><b>Tranquiliser Bow</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i class="none"></i><i>Bone</i><i>String</i><i>Empty Vial</i><i class="none"></i><i>String</i><i class="none"></i><i>Bone</i><i>String</i></span></div><div class="recipe"><b>Tranquiliser Dart (4)</b><span class="craft" style="grid-template-columns:repeat(1, 1fr)"><i>Iron Nugget</i><i>Sedative flower: poppy and its island kin</i><i>Feather</i></span></div><div class="recipe"><b>Syringe</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i class="none"></i><i class="none"></i><i>Iron Nugget</i><i class="none"></i><i>Empty Vial</i><i class="none"></i><i>Iron Ingot</i><i class="none"></i><i class="none"></i></span></div><div class="recipe"><b>Growth Tonic</b><span class="loose">Nutrient Gel + Sugar + Bone Meal + Ember Shard</span></div><div class="recipe"><b>Stasis Tonic</b><span class="loose">Nutrient Gel + Packed Ice + Amber Chip + Amber Chip</span></div><div class="recipe"><b>Dinosaur Medicine</b><span class="loose">Nutrient Gel + Honey Bottle + a small flower + Paper</span></div><div class="recipe"><b>Amber Lens</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i class="none"></i><i>Amber Chip</i><i class="none"></i><i>Amber Chip</i><i>Glass Pane</i><i>Amber Chip</i><i class="none"></i><i>Bone</i><i class="none"></i></span></div><div class="recipe"><b>Chew Bone</b><span class="craft" style="grid-template-columns:repeat(3, 1fr)"><i>Bone</i><i class="none"></i><i>Bone</i><i class="none"></i><i>Bone Block</i><i class="none"></i><i>Bone</i><i class="none"></i><i>Bone</i></span></div></div>
+<h2 id="next">8. And then?</h2>
+<ul>
+<li>Talk to the people of the <a href="people.html">base camp</a>. They have work for you, and tools you cannot make.</li>
+<li>Look for what the <a href="world.html#places">first expedition</a> left, and for the <a href="world.html#relics">relics</a> of those before them.</li>
+<li>Win a <a href="companions.html">small companion</a>.</li>
+<li>Bring <a href="world.html#plants">extinct plants</a> back.</li>
+<li>Collect four sentinels, and go to <a href="world.html#alpha">the altar</a>.</li>
+</ul>
+
+<h2 id="keys">Keys</h2>
+<div class="scroll"><table>
+<tr><th>Key</th><th>What it does</th></tr>
+<tr><td><kbd>J</kbd></td><td>Quest log</td></tr>
+<tr><td><kbd>B</kbd></td><td>Menu of Bonk, Pip and Cinder</td></tr>
+<tr><td><kbd>K</kbd></td><td>Menu of Jimmy</td></tr>
+<tr><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, jump, sprint, sneak</td><td>In the saddle, as described above</td></tr>
+</table></div>
 
 <h2 id="rules">Game rules</h2>
 <div class="scroll"><table>
@@ -158,11 +205,13 @@
 <tr><td><code>islandEventInterval</code></td><td>5</td><td>Days from one event to the next.</td></tr>
 <tr><td><code>islandEventLength</code></td><td>100</td><td>Length of the events in percent.</td></tr>
 <tr><td><code>thornweedSpreads</code></td><td>true</td><td>Thornweed spreads.</td></tr>
+<tr><td><code>dontPressButtons</code></td><td>true</td><td>New land has red buttons that nobody should press.</td></tr>
 </table></div>
+<p class="dim">Data packs can change health, damage, hunger, meals to tame and spawn numbers of every animal: <code>data/jurassicbm/dinosaurs/&lt;id&gt;.json</code>.</p>
 </div>
 </div></main>
 <footer><div class="wrap">
-<p><b>Jurassic BM</b> is a mod for Minecraft 1.21.1 on NeoForge, in English and German. Version 0.1.0, in development.</p>
+<p><b>Jurassic BM</b> is a mod for Minecraft 1.21.1 on NeoForge, in English and German. These pages describe version 1.5.0.</p>
 <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
 </div></footer>
 <dialog class="light" id="light"><img alt=""><p></p></dialog>

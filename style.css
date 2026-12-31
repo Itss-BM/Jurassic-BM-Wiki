@@ -11,7 +11,7 @@
   --fern: #86b45f;
   --wood: #7a5c3b;
   --danger: #e2734f;
-  --wide: 1120px;
+  --wide: 1240px;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; }
@@ -36,7 +36,7 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .top .wrap { display: flex; align-items: center; gap: 18px; min-height: 60px; flex-wrap: wrap; }
 .wordmark { color: var(--amber); text-decoration: none; font-size: 1.25rem; text-transform: uppercase; text-shadow: 2px 2px 0 #4a2c08; white-space: nowrap; }
 .top nav { display: flex; gap: 4px; flex-wrap: wrap; margin-left: auto; }
-.top nav a { color: var(--sail); text-decoration: none; padding: 8px 12px; border-radius: 4px; font-weight: 600; font-size: .95rem; }
+.top nav a { color: var(--sail); text-decoration: none; padding: 8px 9px; border-radius: 4px; font-weight: 600; font-size: .92rem; }
 .top nav a:hover { background: var(--slate-700); }
 .top nav a[aria-current="page"] { background: var(--amber); color: #2a1a05; }
 
@@ -82,13 +82,19 @@ figure.wide img { aspect-ratio: auto; }
 
 /* Bestiary */
 .dino img { aspect-ratio: 5 / 3; object-fit: cover; }
+.dino dl { margin: 8px 0; font-size: .92rem; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; }
+.dino dt { color: var(--sail-dim); }
+.dino dd { margin: 0; }
+.lives { font-size: .9rem !important; }
+.map { max-width: 720px; }
+.gallery .shot figcaption { display: block; }
 .dino .len { font: 700 .9rem ui-monospace, Consolas, monospace; color: var(--amber); }
 .filter { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
 .filter button { font: inherit; font-weight: 600; font-size: .92rem; color: var(--sail); background: var(--slate-800); border: 1px solid var(--line); border-radius: 99px; padding: 6px 14px; cursor: pointer; }
 .filter button[aria-pressed="true"] { background: var(--amber); color: #2a1a05; border-color: var(--amber); }
 
 /* Tutorials */
-.two { display: grid; grid-template-columns: 230px 1fr; gap: 40px; align-items: start; }
+.two { margin-top: 28px; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 40px; align-items: start; }
 .toc { position: sticky; top: 84px; font-size: .95rem; border-left: 3px solid var(--wood); padding-left: 14px; }
 .toc a { display: block; padding: 5px 0; color: var(--sail-dim); text-decoration: none; }
 .toc a:hover { color: var(--amber); }
@@ -98,7 +104,7 @@ figure.wide img { aspect-ratio: auto; }
 .steps > li p { margin: 0 0 .4em; }
 .note, .warn { border-left: 4px solid var(--fern); background: var(--slate-800); padding: 12px 16px; margin: 16px 0; max-width: 72ch; border-radius: 0 4px 4px 0; }
 .warn { border-color: var(--danger); }
-.note b, .warn b { display: block; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--fern); }
+.note > b:first-child, .warn > b:first-child { display: block; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--fern); }
 .warn b { color: var(--danger); }
 code, kbd { font: .92em ui-monospace, Consolas, monospace; background: var(--slate-700); padding: 1px 6px; border-radius: 3px; }
 kbd { border-bottom: 2px solid var(--line); }
@@ -107,18 +113,45 @@ th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--lin
 th { color: var(--amber); font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; }
 .scroll { overflow-x: auto; }
 
-/* Recipes */
-.recipes { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin: 16px 0 22px; }
-.recipe { background: var(--slate-800); border: 1px solid var(--line); border-radius: 4px; padding: 10px 12px 12px; }
-.recipe b { display: block; margin-bottom: 8px; color: var(--amber); font-size: .92rem; }
-.recipe .craft { display: grid; gap: 3px; }
-.recipe .craft i { font-style: normal; font-size: .72rem; line-height: 1.2; min-height: 38px; display: grid; place-items: center; text-align: center; padding: 3px; background: var(--slate-700); border: 1px solid #0c1113; border-radius: 2px; color: var(--sail); overflow-wrap: anywhere; }
-.recipe .craft i.none { background: #141b1e; }
-.recipe .loose { font-size: .88rem; color: var(--sail-dim); }
+/* Recipes: pictures from the game, shown pixel for pixel */
+.recipes { display: flex; flex-wrap: wrap; gap: 14px; margin: 16px 0 22px; align-items: flex-start; }
+.recipe { margin: 0; background: var(--slate-800); border: 1px solid var(--line); border-radius: 4px; padding: 10px; max-width: 100%; }
+.recipe img.px { image-rendering: pixelated; max-width: 100%; height: auto; }
+.recipe figcaption { margin-top: 8px; font-size: .88rem; line-height: 1.4; color: var(--sail-dim); }
+.recipe b { display: block; color: var(--sail); font-size: .95rem; }
+.machine { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(280px, 1fr); gap: 20px; margin: 26px 0; align-items: start; }
+.machine h3 { margin-top: 0; }
+.machine .shot { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.machine .shot img { aspect-ratio: auto; image-rendering: pixelated; }
+.machine .shot figcaption { display: none; }
+details.more { border: 1px solid var(--line); border-radius: 4px; background: #141c1f; margin: 10px 0; padding: 0 14px; }
+details.more summary { cursor: pointer; padding: 12px 0; font-weight: 700; }
+details.more summary span { color: var(--sail-dim); font-weight: 400; margin-left: 6px; }
+
+/* Quests */
+.quests { list-style: none; padding: 0; margin: 14px 0 24px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); align-items: start; }
+.quest { background: var(--slate-800); border: 1px solid var(--line); border-left: 4px solid var(--wood); border-radius: 4px; padding: 14px 16px; }
+.quest h4 { margin: 0 0 .2em; font-size: 1.05rem; color: var(--sail); }
+.quest h4 span { font-size: .78rem; font-weight: 400; color: var(--sail-dim); border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; white-space: nowrap; }
+.quest .who { font-size: .88rem; color: var(--sail-dim); margin: 0 0 .5em; }
+.quest ul { margin: 0 0 .6em; padding-left: 1.2em; }
+.quest .reward { font-size: .92rem; margin: 0 0 .3em; }
+.quest .reward b { color: var(--amber); }
+.quest details { font-size: .92rem; color: var(--sail-dim); }
+.quest summary { cursor: pointer; padding: 4px 0; }
+.quest details p { font-style: italic; margin: .3em 0 0; }
+
+/* The end of the island's page */
+.stones { display: flex; justify-content: center; gap: 10px; margin: 70px 0 0; }
+.stone { width: 44px; height: 44px; background: linear-gradient(135deg, #55636a 0 45%, #46535a 45% 75%, #394449 75%); border-radius: 6px 9px 5px 8px; box-shadow: inset 0 -5px 0 #2c363b; }
+.stone.s1 { height: 38px; margin-top: 6px; border-radius: 10px 6px 8px 5px; }
+.stone.s2 { background: linear-gradient(120deg, #4d5a60 0 50%, #414d53 50%); }
+.stone.s3 { height: 40px; margin-top: 4px; border-radius: 5px 8px 9px 6px; }
+.stone.s4 { transform: rotate(-7deg) translateY(-3px); cursor: default; }
+.stone.s5 { height: 36px; margin-top: 8px; }
+.stone.s6 { border-radius: 9px 5px 7px 9px; background: linear-gradient(140deg, #505d64 0 40%, #3f4b51 40%); }
 
 /* Spoiler */
-.sealed { border: 2px dashed var(--wood); border-radius: 6px; padding: 28px; text-align: center; margin: 28px 0; }
-.sealed button { font: inherit; font-weight: 700; cursor: pointer; background: var(--amber); color: #2a1a05; border: 0; border-radius: 4px; padding: 11px 20px; box-shadow: 0 4px 0 var(--amber-deep); }
 [hidden] { display: none !important; }
 
 /* Lightbox */
@@ -131,9 +164,14 @@ footer { margin-top: 70px; border-top: 3px solid var(--wood); background: var(--
 footer p { max-width: none; margin: 0 0 .4em; }
 
 @media (max-width: 820px) {
-  .two { grid-template-columns: 1fr; gap: 10px; }
+  .two { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .machine { grid-template-columns: minmax(0, 1fr); }
+  .quests, .grid, .grid.small { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+  .top { position: static; }
+  html { scroll-padding-top: 12px; }
+  .stones { gap: 4px; }
   .toc { position: static; display: flex; flex-wrap: wrap; gap: 4px 16px; border-left: 0; border-bottom: 1px solid var(--line); padding: 0 0 12px; }
   .top nav { margin-left: 0; }
-  .top nav a { padding: 6px 9px; }
+  .top nav a { padding: 9px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
