@@ -178,4 +178,4 @@ footer p { max-width: none; margin: 0 0 .4em; }
 
 .tale { margin: 20px 0; padding: 4px 0 4px 18px; border-left: 3px solid #9b6bd6; max-width: 64ch; font-style: italic; }
 .tale p { margin: 0 0 6px; }
-.tale footer { font-style: normal; font-size: .85rem; opacity: .7; }
+.tale cite { display: block; font-style: normal; font-size: .85rem; opacity: .7; }
